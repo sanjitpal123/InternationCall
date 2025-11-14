@@ -10,7 +10,9 @@ app.use(express.urlencoded({ extended: false }));
 app.post("/voice", (req, res) => {
   const twiml = new twilio.twiml.VoiceResponse();
 
-  twiml.say("Hello, your order is two T shirts and one jeans.");
+  twiml.say(
+    "Hello Calling From Simple Coach Hire , your order is two T shirts and one jeans."
+  );
   twiml.say("To confirm your order, press 1. To cancel your order, press 2.");
 
   const gather = twiml.gather({
@@ -31,7 +33,7 @@ app.post("/handle-key", (req, res) => {
   const digit = req.body.Digits;
 
   if (digit === "1") {
-    twiml.say("Thank you! Your order is confirmed.");
+    twiml.say("Congratualtions Sanjit Your order is confirmed");
   } else if (digit === "2") {
     twiml.say("Your order has been cancelled.");
   } else {

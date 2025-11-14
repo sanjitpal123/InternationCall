@@ -12,7 +12,7 @@ async function createCall() {
     const call = await client.calls.create({
       from: "+12058501038", // Your Twilio number
       to: "+918392056130",
-      url: "https://your-domain.com/voice", // IMPORTANT
+      url: "https://internationcall-1.onrender.com/voice", // IMPORTANT
     });
 
     console.log("Call SID:", call.sid);
